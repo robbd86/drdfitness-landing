@@ -1,0 +1,6 @@
+(() => {
+const form=document.getElementById('waitlist-form'); if(!form)return;
+const status=document.getElementById('availability'), result=document.getElementById('form-result'), button=form.querySelector('button'), fields=[form.elements.name,form.elements.email];
+fetch('/api/coaching-waitlist',{headers:{Accept:'application/json'},cache:'no-store'}).then(r=>r.ok?r.json():null).then(data=>{if(data?.enabled===true){status.textContent='Register for a coaching launch update.';fields.forEach(f=>f.disabled=false);button.disabled=false;}}).catch(()=>{});
+form.addEventListener('submit',async e=>{e.preventDefault();if(button.disabled)return;if(!form.reportValidity())return;button.disabled=true;result.textContent='Submitting…';try{const response=await fetch('/api/coaching-waitlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:form.elements.name.value,email:form.elements.email.value,website:form.elements.website.value})});const data=await response.json();if(!response.ok||data.ok!==true)throw new Error('Submission failed');form.reset();result.textContent='Thank you. Your interest has been registered.';}catch{result.textContent='We could not register your interest. Please try again later.';}finally{button.disabled=false;}});
+})();

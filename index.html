@@ -1,146 +1,22 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DRD Fitness - Transform Your Body, Transform Your Life</title>
-    <meta name="description" content="Expert fitness coaching, personalized workout programs, and nutrition guidance. Start your transformation today with DRD Fitness.">
-    
-    <script src="https://cdn.tailwindcss.com"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DRD Fitness | Fitness around real life</title>
+<meta name="description" content="DRD Fitness by Rob Day. Practical fitness, strength and consistency around work and everyday life. Online coaching in development.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#161614">
+<link rel="icon" href="/rebuild/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/rebuild/site.css">
+<script src="/rebuild/site.js" defer></script>
 </head>
-<body class="bg-[#F5F5F5] text-[#2C2C2C] font-sans">
-    <nav class="bg-[#1A1A1D] text-white sticky top-0 z-50 shadow">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-            <a href="/" class="text-xl font-extrabold text-[#FF6B35]">DRD FITNESS</a>
-            <button class="md:hidden flex flex-col gap-1" onclick="toggleMenu()" aria-label="Toggle menu">
-                <span class="w-6 h-0.5 bg-white"></span>
-                <span class="w-6 h-0.5 bg-white"></span>
-                <span class="w-6 h-0.5 bg-white"></span>
-            </button>
-            <ul class="hidden md:flex items-center gap-6 text-sm font-semibold" id="navLinks">
-                <li><a class="hover:text-[#FF6B35]" href="/workouts/workout-builder">Workout Builder</a></li>
-                <li><a class="hover:text-[#FF6B35]" href="/cut-controller/">Cut Controller</a></li>
-                <li><a class="hover:text-[#FF6B35]" href="/supplements">Supplements</a></li>
-                <li><a class="hover:text-[#FF6B35]" href="/blog/fitness-confidence-2026">Blog</a></li>
-                <li><a class="hover:text-[#FF6B35]" href="/gear">My Gear</a></li>
-                <li><a href="https://app.drdfitness.co.uk/?utm_source=drdfitness.co.uk&utm_medium=nav&utm_campaign=launch" class="bg-[#FF6B35] text-white px-4 py-2 rounded-md font-bold hover:shadow">Open App</a></li>
-            </ul>
-        </div>
-        <ul class="md:hidden hidden flex-col gap-4 px-6 pb-6 text-sm font-semibold" id="navLinksMobile">
-            <li><a class="hover:text-[#FF6B35]" href="/workouts/workout-builder">Workout Builder</a></li>
-            <li><a class="hover:text-[#FF6B35]" href="/cut-controller/">Cut Controller</a></li>
-            <li><a class="hover:text-[#FF6B35]" href="/supplements">Supplements</a></li>
-            <li><a class="hover:text-[#FF6B35]" href="/blog/fitness-confidence-2026">Blog</a></li>
-            <li><a class="hover:text-[#FF6B35]" href="/gear">My Gear</a></li>
-            <li><a href="https://app.drdfitness.co.uk/?utm_source=drdfitness.co.uk&utm_medium=nav&utm_campaign=launch" class="inline-flex bg-[#FF6B35] text-white px-4 py-2 rounded-md font-bold w-max">Open App</a></li>
-        </ul>
-    </nav>
-
-    <section class="bg-gradient-to-br from-[#004E89] to-[#1A659E] text-white">
-        <div class="max-w-6xl mx-auto px-6 py-20 text-center">
-            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Transform Your Body,<br>Transform Your Life</h1>
-            <p class="mt-4 text-lg md:text-xl text-white/90">Expert-designed workout programs, personalized nutrition guidance, and the tools you need to achieve your fitness goals.</p>
-            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="https://app.drdfitness.co.uk/?utm_source=drdfitness.co.uk&utm_medium=hero&utm_campaign=launch" class="bg-[#FF6B35] text-white px-6 py-3 rounded-md font-bold hover:shadow-lg">Start Free Trial</a>
-                <a href="/workouts" class="border-2 border-white text-white px-6 py-3 rounded-md font-bold hover:bg-white hover:text-[#004E89]">Explore Workouts</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-16">
-        <div class="max-w-6xl mx-auto px-6">
-            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-[#004E89]">Everything You Need to Succeed</h2>
-            <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                <div class="bg-white rounded-xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
-                    <div class="text-3xl">💪</div>
-                    <h3 class="mt-4 text-xl font-bold text-[#004E89]">Custom Workout Programs</h3>
-                    <p class="mt-2 text-gray-600">Access professionally designed workout plans tailored to your fitness level and goals. From beginner to advanced, we've got you covered.</p>
-                </div>
-                <div class="bg-white rounded-xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
-                    <div class="text-3xl">🎯</div>
-                    <h3 class="mt-4 text-xl font-bold text-[#004E89]">Workout Builder</h3>
-                    <p class="mt-2 text-gray-600">Create your own custom workouts with our intuitive builder. Mix and match exercises to design the perfect routine for your needs.</p>
-                </div>
-                <div class="bg-white rounded-xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
-                    <div class="text-3xl">📊</div>
-                    <h3 class="mt-4 text-xl font-bold text-[#004E89]">Progress Tracking</h3>
-                    <p class="mt-2 text-gray-600">Track your workouts, monitor your progress, and see your improvements over time with detailed analytics and insights.</p>
-                </div>
-                <div class="bg-white rounded-xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
-                    <div class="text-3xl">🥗</div>
-                    <h3 class="mt-4 text-xl font-bold text-[#004E89]">Nutrition Guidance</h3>
-                    <p class="mt-2 text-gray-600">Get expert nutrition advice and meal planning support to fuel your workouts and optimize your results.</p>
-                </div>
-                <div class="bg-white rounded-xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
-                    <div class="text-3xl">📱</div>
-                    <h3 class="mt-4 text-xl font-bold text-[#004E89]">Mobile App Access</h3>
-                    <p class="mt-2 text-gray-600">Take your workouts anywhere with our mobile-friendly app. Train at the gym, at home, or on the go.</p>
-                </div>
-                <div class="bg-white rounded-xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
-                    <div class="text-3xl">🛒</div>
-                    <h3 class="mt-4 text-xl font-bold text-[#004E89]">Supplement Recommendations</h3>
-                    <p class="mt-2 text-gray-600">Discover the supplements that can support your fitness journey with our curated recommendations and guides.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="bg-[#1A1A1D] text-white py-16">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                <div>
-                    <div class="text-3xl md:text-4xl font-extrabold text-[#FF6B35]">1,100+</div>
-                    <div class="mt-1 text-sm text-white/80">Active Community Members</div>
-                </div>
-                <div>
-                    <div class="text-3xl md:text-4xl font-extrabold text-[#FF6B35]">500+</div>
-                    <div class="mt-1 text-sm text-white/80">Workout Programs</div>
-                </div>
-                <div>
-                    <div class="text-3xl md:text-4xl font-extrabold text-[#FF6B35]">10+</div>
-                    <div class="mt-1 text-sm text-white/80">Years Experience</div>
-                </div>
-                <div>
-                    <div class="text-3xl md:text-4xl font-extrabold text-[#FF6B35]">24/7</div>
-                    <div class="mt-1 text-sm text-white/80">App Access</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="bg-gradient-to-br from-[#FF6B35] to-[#FF8A5B] text-white py-16">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-            <h2 class="text-3xl md:text-4xl font-extrabold">Ready to Start Your Transformation?</h2>
-            <p class="mt-3 text-lg text-white/90">Join thousands of others who are achieving their fitness goals with DRD Fitness</p>
-            <a href="https://app.drdfitness.co.uk/?utm_source=drdfitness.co.uk&utm_medium=cta&utm_campaign=launch" class="mt-6 inline-flex bg-white text-[#FF6B35] px-6 py-3 rounded-md font-bold hover:shadow-lg">Get Started Today</a>
-        </div>
-    </section>
-
-    <footer class="bg-[#1A1A1D] text-white py-10">
-        <div class="max-w-6xl mx-auto px-6 flex flex-wrap justify-center gap-6 text-sm">
-            <a href="/workouts" class="hover:text-[#FF6B35]">Workouts</a>
-            <a href="/supplements" class="hover:text-[#FF6B35]">Supplements</a>
-            <a href="/blog/fitness-confidence-2026" class="hover:text-[#FF6B35]">Blog</a>
-            <a href="/gear" class="hover:text-[#FF6B35]">Gear</a>
-            <a href="/privacy" class="hover:text-[#FF6B35]">Privacy Policy</a>
-            <a href="/terms" class="hover:text-[#FF6B35]">Terms of Service</a>
-        </div>
-        <p class="mt-6 text-center text-xs text-white/60">&copy; 2025 DRD Fitness. All rights reserved.</p>
-    </footer>
-
-    <script>
-        function toggleMenu() {
-            const navLinks = document.getElementById('navLinksMobile');
-            navLinks.classList.toggle('hidden');
-        }
-
-        document.addEventListener('click', function(event) {
-            const navLinks = document.getElementById('navLinksMobile');
-            if (!event.target.closest('nav')) {
-                navLinks.classList.add('hidden');
-            }
-        });
-    </script>
-    <script src="/scripts/cookie-consent.js"></script>
-</body>
-</html>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap nav"><a class="wordmark" href="/" aria-label="DRD Fitness home">DRD<span>.</span><small>FITNESS</small></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#coaching">Coaching</a><a href="#resources">Resources</a></nav><a class="nav-cta" href="#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a></div></header>
+<main id="main">
+<section class="hero dark"><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow"><span></span> Fitness for real life</p><h1>Built through<br><em>consistency.</em></h1><p class="intro">Work, family, a life outside the gym. Getting stronger shouldn't mean giving any of it up.</p><a class="button light" href="#waitlist">Join the coaching waitlist <span aria-hidden="true">↗</span></a><p class="micro">Online coaching in development · UK</p></div><div class="hero-art" aria-hidden="true"><div class="art-top"><span>DRD / 01</span><span>THE WORK IS YOURS.</span></div><div class="art-mark">DRD<span>.</span></div><div class="art-bottom"><span>STRENGTH<br>CONSISTENCY<br>PROGRESS</span><span>01 — 03</span></div></div></div><div class="wrap hero-foot"><span>Independent fitness brand</span><span>Built around everyday life</span></div></section>
+<section class="paper section" id="about"><div class="wrap split"><div><p class="eyebrow"><span></span> 01 / Behind DRD</p><h2>I'm Rob.<br>Fitness is part<br>of my life.</h2></div><div class="body-copy"><p>I work full-time as an electrical controls engineer, run a business and make time to train around family life. I know what it's like to fit the gym into a busy week.</p><p>I'm currently studying Level 2 Gym Instruction and plan to progress to Level 3 Personal Training. DRD is where I'll share what I'm learning, how I train and the habits that help me stay consistent.</p><p>My aim is to build a coaching service that makes fitness feel achievable for people with real commitments.</p><span class="signature">Rob / Founder, DRD Fitness</span></div></div></section>
+<section class="section dark coaching" id="coaching"><div class="wrap split"><div><p class="eyebrow"><span></span> 02 / Online coaching</p><h2>A plan that<br>fits your life.</h2><p class="intro">I'm building a straightforward 1:1 online coaching service for people who want more structure and support with their training.</p><a class="button light" href="#waitlist">Register your interest <span aria-hidden="true">↗</span></a></div><div class="service-list"><p class="micro">Planned coaching experience</p><article><span>01</span><div><h3>Training with direction</h3><p>Programmes designed around your experience, schedule and available equipment.</p></div></article><article><span>02</span><div><h3>Regular accountability</h3><p>Weekly check-ins, progress reviews and a clear next step.</p></div></article><article><span>03</span><div><h3>Room for real life</h3><p>Practical habits and adjustments when work or family commitments change.</p></div></article><p class="micro">Coaching will only open once my qualifications and appropriate insurance are in place. No paid services are currently available.</p></div></div></section>
+<section class="section paper" id="resources"><div class="wrap"><div class="section-head"><div><p class="eyebrow"><span></span> 03 / Free resources</p><h2>Make a start.</h2></div><p>Useful things to help you take ownership of your routine, without having to sign up for coaching.</p></div><div class="resource-list"><a href="/rebuild/guide.html"><span class="resource-num">01</span><div><h3>The real-life fitness blueprint</h3><p>A printable weekly routine and consistency planner.</p></div><span class="arrow" aria-hidden="true">↗</span></a><a href="/macro-calculator/"><span class="resource-num">02</span><div><h3>Macro calculator</h3><p>Explore estimated nutrition targets. General information only.</p></div><span class="arrow" aria-hidden="true">↗</span></a></div></div></section>
+<section class="section warm" id="waitlist"><div class="wrap split"><div><p class="eyebrow"><span></span> 04 / Stay in the loop</p><h2>Interested in<br>working together?</h2><p>Register your interest in future online coaching. No commitment, no payment.</p></div><div><form id="waitlist-form" novalidate><p class="form-state" id="availability">Preview only. Registrations are not open yet.</p><label for="name">First name (optional)</label><input id="name" name="name" autocomplete="given-name" maxlength="80" disabled><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required disabled><div class="trap" aria-hidden="true"><label for="website">Leave blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div><p class="fine">Your email will be used to contact you about the coaching launch. See the <a href="/rebuild/waitlist-privacy.html">waitlist privacy information</a>. No payment details or health information are needed.</p><button class="button black" type="submit" disabled>Join the waitlist <span aria-hidden="true">↗</span></button><p id="form-result" role="status" aria-live="polite"></p></form></div></div></section>
+<section class="section paper faq"><div class="wrap split"><div><p class="eyebrow"><span></span> 05 / A few answers</p><h2>Good to know.</h2></div><div><details><summary>Can I book coaching now?</summary><p>Not yet. I'm working through my qualifications and building the service before accepting paying clients.</p></details><details><summary>Who will it be for?</summary><p>Adults looking for a more consistent approach to strength and general fitness around work and everyday life.</p></details><details><summary>Do I need to be experienced in the gym?</summary><p>No. The planned service will be designed around your starting point, with appropriate screening before coaching begins.</p></details><details><summary>Is the waitlist a commitment?</summary><p>No. It's a way to hear when coaching becomes available, without any obligation to buy.</p></details></div></div></section>
+</main><footer class="dark"><div class="wrap footer"><a class="wordmark" href="/">DRD<span>.</span><small>FITNESS</small></a><p>Fitness around real life.<br><small>Independent · UK</small></p><div class="footer-links"><a href="/rebuild/waitlist-privacy.html">Waitlist privacy</a><a href="/privacy/">Existing tools privacy</a><a href="/terms/">Terms</a><a href="https://app.drdfitness.co.uk/">Existing app access ↗</a></div></div></footer>
+</body></html>
